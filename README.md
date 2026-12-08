@@ -13,8 +13,8 @@
   <summary>:zap: Recent GitHub Activity</summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#5](https://github.com/scientific-ontology-network/strix-roost/pull/5) in [scientific-ontology-network/strix-roost](https://github.com/scientific-ontology-network/strix-roost)
-2. 🎉 Merged PR [#5](https://github.com/scientific-ontology-network/strix/pull/5) in [scientific-ontology-network/strix](https://github.com/scientific-ontology-network/strix)
+1. ℹ️ Assigned PR [#6](https://github.com/scientific-ontology-network/strix-roost/pull/6) in [scientific-ontology-network/strix-roost](https://github.com/scientific-ontology-network/strix-roost)
+2. 💪 Opened PR [#6](https://github.com/scientific-ontology-network/strix-roost/pull/6) in [scientific-ontology-network/strix-roost](https://github.com/scientific-ontology-network/strix-roost)
 3. 💪 Opened PR [#5](https://github.com/scientific-ontology-network/strix-roost/pull/5) in [scientific-ontology-network/strix-roost](https://github.com/scientific-ontology-network/strix-roost)
 4. 💪 Opened PR [#5](https://github.com/scientific-ontology-network/strix/pull/5) in [scientific-ontology-network/strix](https://github.com/scientific-ontology-network/strix)
 5. 🎉 Merged PR [#1](https://github.com/scientific-ontology-network/strix-roost/pull/1) in [scientific-ontology-network/strix-roost](https://github.com/scientific-ontology-network/strix-roost)
